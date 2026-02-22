@@ -1,0 +1,176 @@
+Minecraft:
+  # ============================================================
+  # Minecraft Theme for Home Assistant
+  # Inspired by the iconic Minecraft color palette
+  # ============================================================
+
+  # Core Minecraft palette
+  primary-color: "#5B8731"           # Grass green
+  accent-color: "#D4A017"            # Gold/XP bar yellow
+  dark-primary-color: "#3B5B1F"      # Dark grass
+  light-primary-color: "#7EC850"     # Light grass
+
+  # Status colors
+  error-color: "#B02E26"             # Minecraft red (wool)
+  warning-color: "#F9801D"           # Orange (wool)
+  success-color: "#5E7C16"           # Lime green
+  info-color: "#3C44AA"             # Blue (wool)
+
+  modes:
+    light:
+      # ---- Text ----
+      primary-text-color: "#3F3F3F"
+      secondary-text-color: "#6D6D6D"
+      text-primary-color: "#FFFFFF"
+      disabled-text-color: "#9E9E9E"
+
+      # ---- Backgrounds ----
+      primary-background-color: "#D7CDB5"    # Sand / parchment
+      secondary-background-color: "#C4B998"  # Darker sand
+      card-background-color: "#EDE4D0"       # Light parchment
+
+      # ---- Sidebar ----
+      sidebar-background-color: "#6B5B4E"    # Oak wood
+      sidebar-text-color: "#F0E6D2"
+      sidebar-icon-color: "#C4B998"
+      sidebar-selected-text-color: "#FFFFFF"
+      sidebar-selected-icon-color: "#D4A017"
+      sidebar-selected-background-color: "#5B4B3E"
+
+      # ---- Header ----
+      app-header-background-color: "#5B8731"
+      app-header-text-color: "#FFFFFF"
+      app-header-edit-background-color: "#3B5B1F"
+
+      # ---- Cards ----
+      ha-card-border-radius: "4px"
+      ha-card-border-color: "#B0A48A"
+      ha-card-border-width: "2px"
+      ha-card-box-shadow: "2px 2px 0px 0px rgba(0, 0, 0, 0.15)"
+
+      # ---- Dividers ----
+      divider-color: "#B0A48A"
+
+      # ---- Switches ----
+      switch-checked-color: "#5B8731"
+      switch-unchecked-button-color: "#9E9E9E"
+      switch-unchecked-track-color: "#C4B998"
+
+      # ---- Sliders ----
+      slider-color: "#5B8731"
+      slider-secondary-color: "#7EC850"
+      slider-bar-color: "#C4B998"
+
+      # ---- Inputs ----
+      input-idle-line-color: "#B0A48A"
+      input-hover-line-color: "#5B8731"
+      input-fill-color: "#EDE4D0"
+
+      # ---- Labels ----
+      label-badge-background-color: "#5B8731"
+
+      # ---- Scrollbar ----
+      scrollbar-thumb-color: "#B0A48A"
+
+      # ---- State/Icon ----
+      state-icon-color: "#6D6D6D"
+      state-icon-active-color: "#D4A017"
+      state-icon-unavailable-color: "#9E9E9E"
+
+      # ---- Entity state colors ----
+      state-light-on-color: "#D4A017"
+      state-switch-on-color: "#5B8731"
+      state-lock-locked-color: "#5B8731"
+      state-lock-unlocked-color: "#B02E26"
+      state-alarm_control_panel-armed-color: "#B02E26"
+
+      # ---- Code Editor ----
+      code-editor-background-color: "#EDE4D0"
+      codemirror-keyword: "#5B8731"
+      codemirror-string: "#B02E26"
+      codemirror-number: "#D4A017"
+      codemirror-atom: "#3C44AA"
+
+      # ---- Material Design overrides ----
+      mdc-theme-primary: "#5B8731"
+      mdc-theme-secondary: "#D4A017"
+      mdc-theme-surface: "#EDE4D0"
+
+    dark:
+      # ---- Text ----
+      primary-text-color: "#D7CDB5"
+      secondary-text-color: "#9E9485"
+      text-primary-color: "#FFFFFF"
+      disabled-text-color: "#6D6D6D"
+
+      # ---- Backgrounds ----
+      primary-background-color: "#1D1D1D"    # Obsidian dark
+      secondary-background-color: "#2A2A2A"  # Dark stone
+      card-background-color: "#363636"       # Stone brick
+
+      # ---- Sidebar ----
+      sidebar-background-color: "#1A1410"    # Dark oak
+      sidebar-text-color: "#D7CDB5"
+      sidebar-icon-color: "#9E9485"
+      sidebar-selected-text-color: "#FFFFFF"
+      sidebar-selected-icon-color: "#D4A017"
+      sidebar-selected-background-color: "#2A2218"
+
+      # ---- Header ----
+      app-header-background-color: "#2A2A2A"
+      app-header-text-color: "#D7CDB5"
+      app-header-edit-background-color: "#1D1D1D"
+
+      # ---- Cards ----
+      ha-card-border-radius: "4px"
+      ha-card-border-color: "#4A4A4A"
+      ha-card-border-width: "2px"
+      ha-card-box-shadow: "2px 2px 0px 0px rgba(0, 0, 0, 0.4)"
+
+      # ---- Dividers ----
+      divider-color: "#4A4A4A"
+
+      # ---- Switches ----
+      switch-checked-color: "#7EC850"
+      switch-unchecked-button-color: "#6D6D6D"
+      switch-unchecked-track-color: "#4A4A4A"
+
+      # ---- Sliders ----
+      slider-color: "#7EC850"
+      slider-secondary-color: "#5B8731"
+      slider-bar-color: "#4A4A4A"
+
+      # ---- Inputs ----
+      input-idle-line-color: "#4A4A4A"
+      input-hover-line-color: "#7EC850"
+      input-fill-color: "#2A2A2A"
+
+      # ---- Labels ----
+      label-badge-background-color: "#5B8731"
+
+      # ---- Scrollbar ----
+      scrollbar-thumb-color: "#4A4A4A"
+
+      # ---- State/Icon ----
+      state-icon-color: "#9E9485"
+      state-icon-active-color: "#D4A017"
+      state-icon-unavailable-color: "#6D6D6D"
+
+      # ---- Entity state colors ----
+      state-light-on-color: "#D4A017"
+      state-switch-on-color: "#7EC850"
+      state-lock-locked-color: "#7EC850"
+      state-lock-unlocked-color: "#B02E26"
+      state-alarm_control_panel-armed-color: "#B02E26"
+
+      # ---- Code Editor ----
+      code-editor-background-color: "#2A2A2A"
+      codemirror-keyword: "#7EC850"
+      codemirror-string: "#E06C60"
+      codemirror-number: "#D4A017"
+      codemirror-atom: "#6C71C4"
+
+      # ---- Material Design overrides ----
+      mdc-theme-primary: "#7EC850"
+      mdc-theme-secondary: "#D4A017"
+      mdc-theme-surface: "#363636"
